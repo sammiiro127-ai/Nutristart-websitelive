@@ -136,3 +136,4 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 
 /* Portrait photography and a directional veil for the mobile hero. */
 @media(max-width:600px){.hero .hero-copy{background:linear-gradient(90deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.78) 49%,rgba(255,255,255,.48) 100%),url('assets/home-hero-mobile.png') 56% center / cover no-repeat}.hero .hero-copy .lead{color:#171b25}.hero .hero-note{color:#262f43}}
+@media(max-width:600px){.hero .hero-copy{background:linear-gradient(90deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.76) 49%,rgba(255,255,255,.48) 100%),url('assets/home-modern-family-mobile.png') center / cover no-repeat}}
