@@ -123,3 +123,12 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 /* Brighter editorial farm imagery for the home hero. */
 .hero .hero-copy{background:linear-gradient(90deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.86) 38%,rgba(255,255,255,.13) 100%),url('assets/home-farm-hero-v2.png') center / cover no-repeat}
 @media(max-width:600px){.hero .hero-copy{background:linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.8) 62%,rgba(255,255,255,.52)),url('assets/home-farm-hero-v2.png') 72% center / cover no-repeat}}
+
+/* Compact icon-only mobile navigation control. */
+@media(max-width:900px){.menu-toggle{width:50px;height:50px;min-height:50px;padding:0;display:grid;place-items:center;border-radius:17px;background:rgba(255,255,255,.88);box-shadow:0 5px 18px rgba(21,30,90,.1)}.menu-toggle .menu-glyph{display:grid;grid-template-columns:repeat(2,5px);grid-template-rows:repeat(2,5px);gap:4px;margin:0;transition:transform .25s}.menu-glyph i{display:block;background:#151e5a;border-radius:2px}.menu-glyph i:nth-child(2){background:#ed2028}.menu-toggle[aria-expanded="true"] .menu-glyph{transform:rotate(45deg)}.menu-toggle[aria-expanded="true"] .menu-glyph i{background:#fff}}
+@media(prefers-reduced-motion:reduce){.menu-toggle .menu-glyph{transition:none}}
+
+/* Dimensional mission and vision artwork. */
+.purpose-icon{display:block;width:clamp(90px,10vw,140px);height:100px;object-fit:contain;margin:0 0 1rem;filter:drop-shadow(0 9px 10px rgba(14,20,45,.16));transition:transform .3s ease}.mission-panel:hover .purpose-icon,.vision-panel:hover .purpose-icon{transform:translateY(-4px)}.about-purpose-icon{width:95px;height:70px;object-fit:contain;margin:0 0 .7rem}.about-purpose-item{min-width:0}
+@media(max-width:600px){.purpose-icon{width:100%;height:70px;margin-bottom:.65rem}.about-purpose-icon{width:80px;height:60px}}
+@media(prefers-reduced-motion:reduce){.purpose-icon{transition:none}.mission-panel:hover .purpose-icon,.vision-panel:hover .purpose-icon{transform:none}}
