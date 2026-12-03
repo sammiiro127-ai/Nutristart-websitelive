@@ -119,3 +119,7 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 .closing-section{position:relative;isolation:isolate}.closing-section::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:url('assets/closing-pattern.svg') center / 240px 160px repeat;opacity:.2}.closing-nav{justify-content:center}
 .closing-call{gap:.8rem;padding:.65rem 1.1rem;align-items:center;text-align:left}.closing-call svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}.closing-call span{display:flex;flex-direction:column;line-height:1.25}.closing-call small{font-size:.7rem;font-weight:600;color:#535d76}.closing-call strong{font-size:.92rem}
 .footer-logo{display:block;width:min(235px,100%)}.footer-logo img{width:100%;height:auto;filter:url(#logo-white-to-transparent)}
+
+/* Brighter editorial farm imagery for the home hero. */
+.hero .hero-copy{background:linear-gradient(90deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.86) 38%,rgba(255,255,255,.13) 100%),url('assets/home-farm-hero-v2.png') center / cover no-repeat}
+@media(max-width:600px){.hero .hero-copy{background:linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.8) 62%,rgba(255,255,255,.52)),url('assets/home-farm-hero-v2.png') 72% center / cover no-repeat}}
