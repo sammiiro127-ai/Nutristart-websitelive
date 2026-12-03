@@ -180,3 +180,9 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 @media(prefers-reduced-motion:reduce){.pack-display{animation:none}}
 @media(max-width:600px){.pioneer-carousel .pioneer-stage{background-image:linear-gradient(180deg,rgba(7,13,31,.06) 0%,rgba(9,15,35,.15) 48%,rgba(9,14,31,.94) 100%),url('assets/pioneer-modern-feedmill-mobile.png')}}
 .pack-variant-label{z-index:2}
+
+/* A centered, prominent one-step call action. */
+.closing-slide .closing-call{display:flex;width:max-content;max-width:100%;margin:1.1rem auto .5rem;padding:.9rem 1.5rem;font-size:1rem;box-shadow:0 10px 26px rgba(102,0,10,.18)}.closing-call span{display:block}
+
+/* A subtle, diffused cone of light from the mill lamp. */
+.pioneer-carousel .pioneer-stage::before{top:0;left:50%;width:min(52%,220px);height:48%;clip-path:polygon(42% 0,58% 0,92% 100%,8% 100%);background:linear-gradient(90deg,transparent,rgba(255,250,230,.24) 28%,rgba(255,255,245,.38) 50%,rgba(255,250,230,.24) 72%,transparent),linear-gradient(180deg,rgba(255,255,245,.32),transparent 90%);opacity:.65;filter:blur(8px);transform:translateX(-50%);pointer-events:none}
