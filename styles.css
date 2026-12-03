@@ -94,3 +94,13 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 /* Place the mission and vision together after the opening hero. */
 .mission-section{padding-top:1.75rem;padding-bottom:0}
 @media(max-width:600px){.mission-section{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:1.25rem;padding-bottom:0}.mission-panel,.vision-panel{padding:1rem;overflow-wrap:break-word}.mission-panel h2,.vision-panel h2{font-size:clamp(1.15rem,4.4vw,1.7rem);letter-spacing:-.045em}.mission-panel p:last-child,.vision-panel p:last-child{font-size:.875rem;line-height:1.5}.mission-panel .eyebrow,.vision-panel .eyebrow{font-size:.62rem;letter-spacing:.1em;margin-bottom:1rem}.mission-section .purpose-art{width:55px;top:.65rem;right:.65rem}}
+
+/* Swipeable closing calls to action. */
+.closing-carousel{display:flex;gap:0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.75) rgba(255,255,255,.22);padding-bottom:.8rem;touch-action:pan-x pan-y}
+.closing-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;padding-right:1rem}
+.closing-slide h2{font-size:clamp(2.35rem,5.5vw,5.5rem)}
+.closing-slide .button{margin-bottom:.5rem}
+.closing-carousel:focus-visible{outline:3px solid white;outline-offset:5px}
+@media(max-width:600px){.closing-slide h2{font-size:clamp(2rem,8vw,3.2rem)}.closing-carousel{margin-bottom:.5rem}}
+@media(prefers-reduced-motion:reduce){.closing-carousel{scroll-behavior:auto}}
+.closing-hint{margin:.45rem 0 0;font-size:.75rem;letter-spacing:.04em;font-weight:700;color:rgba(255,255,255,.85)}.closing-hint span{margin-left:.3rem;font-size:1rem}
