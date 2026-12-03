@@ -104,3 +104,13 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 @media(max-width:600px){.closing-slide h2{font-size:clamp(2rem,8vw,3.2rem)}.closing-carousel{margin-bottom:.5rem}}
 @media(prefers-reduced-motion:reduce){.closing-carousel{scroll-behavior:auto}}
 .closing-hint{margin:.45rem 0 0;font-size:.75rem;letter-spacing:.04em;font-weight:700;color:rgba(255,255,255,.85)}.closing-hint span{margin-left:.3rem;font-size:1rem}
+
+/* A distinct closing carousel and a calm, compact footer. */
+.closing-section{background:#ed2028;color:#fff;padding:clamp(2.5rem,5vw,5rem) 4%;overflow:hidden}
+.closing-inner{max-width:1325px;margin:auto;min-width:0}
+.closing-carousel{width:100%;min-width:0;scrollbar-width:none;padding:0}.closing-carousel::-webkit-scrollbar{display:none}
+.closing-slide{padding-right:1rem}.closing-slide h2{margin-bottom:.8rem}.closing-slide p:not(.eyebrow){margin-bottom:1rem}
+.closing-nav{display:flex;gap:.5rem;margin-top:1.1rem}.closing-nav button{width:42px;height:42px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:transparent;color:#fff;font-size:1.25rem;line-height:1}.closing-nav button:hover,.closing-nav button:focus-visible{background:#fff;color:#151e5a}
+.site-footer{background:#f6f6f7;color:#333}.footer-inner{max-width:1325px;margin:auto;padding:3rem 4%;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;min-width:0}.footer-brand strong{font-family:Sora,Arial,sans-serif;font-size:1.2rem;letter-spacing:-.04em}.footer-brand strong span{display:block;color:#ed2028;font-size:.7rem;letter-spacing:.04em}.footer-brand p,.footer-column p,.footer-column a{font-size:.875rem;line-height:1.6;color:#555}.footer-brand p{margin-top:1rem}.footer-column{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:.35rem}.footer-column a{overflow-wrap:anywhere}.footer-column a:hover{text-decoration:underline}.footer-column .footer-label{color:#222;font-weight:700;margin:0 0 .5rem}.footer-column p{margin:0}.footer-legal{max-width:1325px;margin:auto;padding:1rem 4%;border-top:1px solid #d9d9de;font-size:.75rem;color:#777}
+.hero .hero-note{font-style:italic;text-transform:none;letter-spacing:.06em;font-weight:600}
+@media(max-width:600px){.closing-section{padding:2.25rem 4%}.closing-slide h2{font-size:clamp(2rem,8vw,2.8rem)}.footer-inner{grid-template-columns:1fr 1fr;gap:1.5rem;padding:2.25rem 4%}.footer-brand{grid-column:1/-1}.footer-brand p{margin:.5rem 0 0}.footer-column p,.footer-column a{font-size:.8rem}}
