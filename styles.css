@@ -165,3 +165,18 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 .pioneer-carousel .pioneer-stage::after{content:"";position:absolute;z-index:0;top:.4rem;left:50%;width:min(40%,175px);height:14px;transform:translateX(-50%);border-radius:50%;background:#fff;box-shadow:0 0 12px 6px rgba(232,255,255,.8),0 0 36px 16px rgba(174,236,255,.35);pointer-events:none}
 .pioneer-carousel .pioneer-stage .poster-bag{filter:drop-shadow(0 18px 16px rgba(0,0,0,.45)) drop-shadow(0 0 15px rgba(230,252,255,.36))}
 @media(max-width:600px){.pioneer-carousel .pioneer-stage::before{top:0;width:min(85%,330px);height:65%}}
+
+/* Modern feed mill with a restrained product spotlight. */
+.pioneer-carousel .pioneer-stage{background:linear-gradient(180deg,rgba(7,13,31,.06) 0%,rgba(9,15,35,.15) 48%,rgba(9,14,31,.94) 100%),url('assets/pioneer-modern-feedmill.png') center / cover no-repeat;padding-top:2.7rem}
+.pioneer-carousel .pioneer-stage::before{top:0;left:50%;width:min(66%,290px);height:52%;transform:translateX(-50%);clip-path:none;border:0;border-radius:0;opacity:.48;background:radial-gradient(ellipse at 50% 0,rgba(255,255,255,.56),rgba(250,242,217,.14) 30%,transparent 70%);box-shadow:none}
+.pioneer-carousel .pioneer-stage::after{top:49%;left:50%;width:min(30%,120px);height:18px;border-radius:50%;transform:translateX(-50%);background:rgba(11,16,28,.42);filter:blur(9px);box-shadow:none}
+.mill-sign{position:absolute;top:1rem;left:1rem;z-index:1;display:flex;flex-direction:column;padding:.32rem .55rem;background:rgba(17,27,60,.76);border:1px solid rgba(255,255,255,.25);border-radius:5px;color:#fff;line-height:1.15;font-size:.6rem;letter-spacing:.04em}.mill-sign strong{font-size:.7rem}.mill-sign span{color:#ffe3a1}
+.pack-display{position:relative;z-index:1;width:min(35%,170px);aspect-ratio:1067/1473;align-self:flex-start;flex:none;animation:pack-hover 6s ease-in-out infinite;filter:drop-shadow(0 13px 8px rgba(0,0,0,.32))}
+.pioneer-carousel .pioneer-stage .pack-display .poster-bag{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;animation:none;filter:none;object-fit:contain}
+.pack-variant-label{position:absolute;left:29%;top:43%;width:41%;height:21.5%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2%;padding:2%;background:linear-gradient(145deg,#fafbfd,#dce6f4);box-shadow:0 1px 3px rgba(20,25,55,.2);color:#111d50;text-align:center;line-height:1.05;transform:rotate(.3deg);pointer-events:none}.pack-variant-label[hidden]{display:none}.pack-variant-label strong{font-family:Arial,sans-serif;font-size:clamp(6px,1.4vw,9px);letter-spacing:-.03em}.pack-variant-label span{font-size:clamp(5px,1vw,7px);font-weight:700}.pack-variant-label small{font-size:clamp(4px,.8vw,6px)}
+.carousel-details .carousel-note{max-width:39ch}
+@keyframes pack-hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(max-width:600px){.pioneer-carousel .pioneer-stage{padding-top:2.5rem}.pioneer-carousel .pioneer-stage::before{top:0;width:min(65%,255px);height:49%}.pioneer-carousel .pioneer-stage::after{top:47%}.pack-display{width:min(37%,150px)}}
+@media(prefers-reduced-motion:reduce){.pack-display{animation:none}}
+@media(max-width:600px){.pioneer-carousel .pioneer-stage{background-image:linear-gradient(180deg,rgba(7,13,31,.06) 0%,rgba(9,15,35,.15) 48%,rgba(9,14,31,.94) 100%),url('assets/pioneer-modern-feedmill-mobile.png')}}
+.pack-variant-label{z-index:2}
