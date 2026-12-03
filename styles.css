@@ -159,3 +159,9 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 /* Pioneer feed and scoop imagery, softened into the information panel. */
 .feed-copy{isolation:isolate;background:linear-gradient(90deg,rgba(19,27,70,.97) 0%,rgba(19,27,70,.9) 44%,rgba(19,27,70,.68) 100%),url('assets/pioneer-feed-scoop.png') 80% 56% / 170% auto no-repeat;color:#fff}.feed-copy h3,.feed-copy p{position:relative}.feed-copy h3{max-width:14ch}.feed-copy p:not(.eyebrow){max-width:43ch}
 @media(max-width:600px){.feed-copy{background:linear-gradient(90deg,rgba(19,27,70,.98) 0%,rgba(19,27,70,.89) 48%,rgba(19,27,70,.65) 100%),url('assets/pioneer-feed-scoop.png') 80% 55% / 180% auto no-repeat}}
+
+/* A soft overhead beam surrounds the floating Pioneer pack. */
+.pioneer-carousel .pioneer-stage::before{top:0;left:50%;width:min(82%,400px);height:69%;aspect-ratio:auto;transform:translateX(-50%);clip-path:polygon(37% 0,63% 0,97% 100%,3% 100%);border:0;border-radius:0;background:linear-gradient(90deg,transparent 0%,rgba(217,249,255,.13) 18%,rgba(255,255,255,.48) 49%,rgba(220,250,255,.14) 82%,transparent 100%),linear-gradient(180deg,rgba(255,255,255,.54),rgba(215,246,255,.12) 55%,transparent 100%);box-shadow:none;opacity:.8;pointer-events:none}
+.pioneer-carousel .pioneer-stage::after{content:"";position:absolute;z-index:0;top:.4rem;left:50%;width:min(40%,175px);height:14px;transform:translateX(-50%);border-radius:50%;background:#fff;box-shadow:0 0 12px 6px rgba(232,255,255,.8),0 0 36px 16px rgba(174,236,255,.35);pointer-events:none}
+.pioneer-carousel .pioneer-stage .poster-bag{filter:drop-shadow(0 18px 16px rgba(0,0,0,.45)) drop-shadow(0 0 15px rgba(230,252,255,.36))}
+@media(max-width:600px){.pioneer-carousel .pioneer-stage::before{top:0;width:min(85%,330px);height:65%}}
