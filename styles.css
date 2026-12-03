@@ -155,3 +155,7 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 @keyframes pioneer-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
 @media(max-width:600px){.pioneer-carousel .pioneer-stage::before{top:1.1rem;width:min(75%,275px)}.carousel-details{left:1.5rem;right:1.5rem}.carousel-details .carousel-note{font-size:.75rem}}
 @media(prefers-reduced-motion:reduce){.pioneer-carousel .pioneer-stage .poster-bag{animation:none}}
+
+/* Pioneer feed and scoop imagery, softened into the information panel. */
+.feed-copy{isolation:isolate;background:linear-gradient(90deg,rgba(19,27,70,.97) 0%,rgba(19,27,70,.9) 44%,rgba(19,27,70,.68) 100%),url('assets/pioneer-feed-scoop.png') 80% 56% / 170% auto no-repeat;color:#fff}.feed-copy h3,.feed-copy p{position:relative}.feed-copy h3{max-width:14ch}.feed-copy p:not(.eyebrow){max-width:43ch}
+@media(max-width:600px){.feed-copy{background:linear-gradient(90deg,rgba(19,27,70,.98) 0%,rgba(19,27,70,.89) 48%,rgba(19,27,70,.65) 100%),url('assets/pioneer-feed-scoop.png') 80% 55% / 180% auto no-repeat}}
