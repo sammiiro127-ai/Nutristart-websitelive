@@ -198,3 +198,7 @@ nav a[aria-current="page"]:not(.nav-cta){color:#b51622}nav a[aria-current="page"
 .story-intro .story-kicker,.journey-section .section-head .eyebrow{font-family:"Segoe Script","Brush Script MT",cursive;font-size:clamp(1rem,1.6vw,1.25rem);font-weight:500;letter-spacing:0;text-transform:none}
 .closing-slide{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 1rem}.closing-slide h2{max-width:16ch;margin:.5rem auto 1rem;text-wrap:balance}.closing-slide p:not(.eyebrow){max-width:42ch;margin:0 auto 1.2rem;text-wrap:balance}.closing-slide .button{align-self:center}.closing-nav{justify-content:center}
 @media(max-width:600px){.pioneer-mark{width:94px;height:57px}.closing-slide h2{font-size:clamp(2.05rem,8vw,3rem);line-height:1.08}.closing-slide p:not(.eyebrow){max-width:30ch}}
+
+/* A subtle view of a family looking over their farm. */
+.closing-section{background:linear-gradient(90deg,rgba(180,13,30,.91),rgba(203,17,35,.84)),url('assets/home-modern-family-mobile.png') center 62% / cover no-repeat}.closing-section::before{opacity:.1}
+@media(max-width:600px){.closing-section{background-position:center,center 64%}}
